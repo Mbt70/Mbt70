@@ -7,13 +7,14 @@
 
 | 프로젝트 | 역할·결과 | 문서·코드 |
 | --- | --- | --- |
+| 블랙박스 영상 기반 고의사고 분석 AI 경진대회 | 혼자 참가, 996명 중 2위 (국립과학수사연구원장상) | [프로젝트 설명](https://kimjongmin.vercel.app/projects/dacon-blackbox/) |
 | LG CNS Optimization Grand Challenge 2026 | 조선소 블록 배치·스케줄링 최적화, 958팀 중 13위 | [프로젝트 설명](https://kimjongmin.vercel.app/projects/ogc-2026/) |
-| ThermoShift | 한이음 드림업 팀장. 재실 추정·열모델·MPC를 결합한 제어 프로토타입; 목업 검증 중 | [프로젝트 설명](https://kimjongmin.vercel.app/projects/thermoshift/) · [코드](https://github.com/Mbt70/ThermoShift-hanium) |
-| Re:Action | 한이음 드림업 팀장. 프로젝트 총괄·일정 관리·백엔드 기능 개발; 프로토타입 개발·검증 중 | [프로젝트 설명](https://kimjongmin.vercel.app/projects/reaction/) · [통합 저장소](https://github.com/hanium-reaction/26_HA015) |
+| OIBC 2026 Challenge | 태양광 발전량 예측, 2인 팀, 최종 4위 우수상 | [프로젝트 설명](https://kimjongmin.vercel.app/projects/oibc-2026/) |
+| ThermoShift | 한이음 드림업 팀장, 장려상. 재실 추정·열모델·MPC를 결합한 제어 프로토타입; 12 L 목업에서 동작 확인 | [프로젝트 설명](https://kimjongmin.vercel.app/projects/thermoshift/) · [코드](https://github.com/Mbt70/ThermoShift-hanium) |
+| Re:Action | 한이음 드림업 팀장·PM, 우수 프로젝트. 문제 정의·일정 관리·AI 흐름과 평가 설계·발표 | [프로젝트 설명](https://kimjongmin.vercel.app/projects/reaction/) · [통합 저장소](https://github.com/hanium-reaction/26_HA015) |
 
 ## 다른 기록
 
-- [OpenClaw Personal OS / AgentBox](openclaw-personal-os.md) — 개인 AI 작업 흐름 실험
 - [통계 데이터 분석](https://github.com/Mbt70/Kostat_analysis_AI_industrial_forecast) — AI·산업 전망 분석
 - [Line tracer](https://github.com/Mbt70/line-tracer) — 기초 공학 설계
 
