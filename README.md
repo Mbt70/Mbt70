@@ -15,15 +15,13 @@ I am an industrial engineering student in Korea working on optimization and appl
 
 ## 수상
 
-| 시기 | 대회 | 결과 | 참가 |
-| --- | --- | --- | --- |
-| 2026.11 | [OIBC 2026 Challenge](https://kimjongmin.vercel.app/projects/oibc-2026/) | **4위**, 우수상 | 2인 팀 |
-| 2026.11 | 한이음 드림업 2026 · [ThermoShift](https://kimjongmin.vercel.app/projects/thermoshift/) | **장려상** | 팀장 |
-| 2026.11 | 한이음 드림업 2026 · [Re:Action](https://kimjongmin.vercel.app/projects/reaction/) | **우수 프로젝트** | 팀장 |
-| 2026.10 | [블랙박스 영상 기반 고의사고 분석 AI 경진대회](https://kimjongmin.vercel.app/projects/dacon-blackbox/) | 996명 중 **2위**, 최우수상 (국립과학수사연구원장상) | 개인 |
-| 2026.09 | [LG CNS Optimization Grand Challenge 2026](https://kimjongmin.vercel.app/projects/ogc-2026/) | 55개국 958팀 중 **13위** | 3인 팀 |
-| 2026.06 | [KIAS CAC 여름학교 2026](https://kimjongmin.vercel.app/projects/kias-cac-2026/) | 우수 프로젝트상 **2등** | 5인 팀 |
-| 2025.08 | SK AI Dream Camp 2025 | 중급 **1위**, 고급 **3위** | 교육 과정 |
+- [OIBC 2026 Challenge](https://kimjongmin.vercel.app/projects/oibc-2026/) — **4위**, 우수상 · 2인 팀, 2026.11
+- 한이음 드림업 2026 · [ThermoShift](https://kimjongmin.vercel.app/projects/thermoshift/) — **장려상** · 팀장, 2026.11
+- 한이음 드림업 2026 · [Re:Action](https://kimjongmin.vercel.app/projects/reaction/) — **우수 프로젝트** · 팀장, 2026.11
+- [블랙박스 영상 기반 고의사고 분석 AI 경진대회](https://kimjongmin.vercel.app/projects/dacon-blackbox/) — 996명 중 **2위**, 최우수상 (국립과학수사연구원장상) · 개인, 2026.10
+- [LG CNS Optimization Grand Challenge 2026](https://kimjongmin.vercel.app/projects/ogc-2026/) — 55개국 958팀 중 **13위** · 3인 팀, 2026.09
+- [KIAS CAC 여름학교 2026](https://kimjongmin.vercel.app/projects/kias-cac-2026/) — 우수 프로젝트상 **2등** · 5인 팀, 2026.06
+- SK AI Dream Camp 2025 — 중급 **1위**, 고급 **3위** · 교육 과정, 2025.08
 
 ## 대표 프로젝트
 
